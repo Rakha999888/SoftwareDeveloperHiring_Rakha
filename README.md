@@ -21,11 +21,15 @@ A production-ready enterprise admin dashboard and management system designed for
 
 ---
 
-## 🛠️ Tech Stack & Architecture
-- **Frontend**: React 18, Vite, Tailwind CSS, Lucide React Icons.
-- **State Management & UI Components**: Responsive grid layouts, interactive modals, real-time filtering.
+## 🛠️ Tech Stack & Free Tools Integration
+- **Frontend & Routing**: React 18, Vite, Tailwind CSS, Lucide React Icons.
+- **Database & Auth**: Firebase Auth + Firestore (Spark Plan — 100% free, no credit card required).
+- **Push Alerts & FCM**: Firebase Cloud Messaging (FCM) for real-time order and inventory notifications.
+- **Product Images**: Cloudinary (Free Tier - 25GB storage) & ImgBB API for water purifier & spare part catalog images.
+- **Payments**: Razorpay Test Mode (`rzp_test_...`) — Zero KYC required for testing checkout flows.
+- **Location & Mapping**: OpenStreetMap / Leaflet.js (Zero registration) & Geoapify Free Tier.
+- **Notifications**: EmailJS (email alerts) & WhatsApp Gateway (WAHA / TextBee).
 - **Process Management**: PM2 process manager running Vite production preview server (`califnco-admin` on port `4173`).
-- **Automation**: Python-based AI broadcast script.
 
 ---
 
