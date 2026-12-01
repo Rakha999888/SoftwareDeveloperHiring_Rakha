@@ -1,0 +1,150 @@
+{
+  "name": "Califnco Daily Instagram & WhatsApp Status AI Automation",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "hours",
+              "hoursInterval": 24
+            }
+          ]
+        }
+      },
+      "name": "Daily Schedule Trigger",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        250,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "url": "https://api.smlone.cloud/api/products",
+        "options": {}
+      },
+      "name": "Fetch Product Catalog",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        470,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Pick a random product from the catalog\nconst items = $input.all();\nconst products = items[0].json.products || items;\nconst randomProduct = products[Math.floor(Math.random() * products.length)];\nreturn [{ json: randomProduct }];"
+      },
+      "name": "Select Random Product",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        690,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "prompt": "Write an engaging, high-converting social media caption for Instagram and WhatsApp Status for the following water purification product:\nProduct Name: {{$json.name}}\nPrice: \u20b9{{$json.price}}\nDescription: {{$json.desc}}\nInclude relevant hashtags (#WaterPurifier #Califnco #PureWater #HealthFirst #ROsystem) and a call to action to order via Califnco Portal.",
+        "options": {}
+      },
+      "name": "AI Caption Generator (OpenAI)",
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 1.7,
+      "position": [
+        910,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://graph.facebook.com/v18.0/YOUR_IG_USER_ID/media",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={\n  \"image_url\": \"{{ $json.image }}\",\n  \"caption\": \"{{ $json.output }}\",\n  \"access_token\": \"YOUR_META_ACCESS_TOKEN\"\n}",
+        "options": {}
+      },
+      "name": "Post to Instagram (Meta Graph API)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1150,
+        200
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://your-waha-instance/api/status",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={\n  \"text\": \"{{ $json.output }}\\n\\nImage: {{$json.image}}\",\n  \"session\": \"default\"\n}",
+        "options": {}
+      },
+      "name": "Post to WhatsApp Status (WAHA Bonus +10pts)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1150,
+        420
+      ]
+    }
+  ],
+  "connections": {
+    "Daily Schedule Trigger": {
+      "main": [
+        [
+          {
+            "node": "Fetch Product Catalog",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Fetch Product Catalog": {
+      "main": [
+        [
+          {
+            "node": "Select Random Product",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Select Random Product": {
+      "main": [
+        [
+          {
+            "node": "AI Caption Generator (OpenAI)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "AI Caption Generator (OpenAI)": {
+      "main": [
+        [
+          {
+            "node": "Post to Instagram (Meta Graph API)",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Post to WhatsApp Status (WAHA Bonus +10pts)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  }
+}
