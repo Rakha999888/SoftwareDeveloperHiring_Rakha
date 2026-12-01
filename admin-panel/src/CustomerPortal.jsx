@@ -9,12 +9,12 @@ export default function CustomerPortal({ onBackToRoleSelect }) {
   const [serviceBooked, setServiceBooked] = useState(false);
 
   const products = [
-    { id: 'PRD-101', name: 'कैलिफ़्को रो+यूवी+एमएफ प्यूरीफायर', price: 14999, originalPrice: 18999, rating: 4.8, image: '💧', desc: '100% शुद्धता, 12 लीटर क्षमता, कॉपर टेक्नोलॉजी के साथ।' },
-    { id: 'PRD-102', name: 'कैलिफ़्को अल्कलाइन स्मार्ट आरओ', price: 18500, originalPrice: 22000, rating: 4.9, image: '⚡', desc: 'पीഎച്ച് (pH) संतुलन और मिनరल बूस्टर तकनीक।' },
-    { id: 'PRD-103', name: 'कमर्शियल आरओ प्लांट (50 LPH)', price: 45000, originalPrice: 52000, rating: 4.7, image: '🏢', desc: 'ऑफिस, होटल और स्कूलों के लिए उच्च क्षमता वाला जल शोधक।' },
-    { id: 'PRD-104', name: 'कैलिफ़्को यूवी वाटर डिस्पेंसर', price: 12499, originalPrice: 15000, rating: 4.6, image: '🧊', desc: 'गर्म, ठंडा और सामान्य पानी एक ही स्पर्श में।' },
-    { id: 'PRD-105', name: 'रिप्लेसमेंट सेडिमेंट फिल्टर कार्ट्रिज', price: 1200, originalPrice: 1500, rating: 4.5, image: '🔧', desc: 'आसानी से बदलने योग्य उच्च गुणवत्ता वाला फ़िल्टर।' },
-    { id: 'PRD-106', name: 'आरओ मेम्ब्रेन 100 GPD', price: 2499, originalPrice: 3000, rating: 4.8, image: '🛡️', desc: 'हाई टीडीएस रिमूवल और लंबी उम्र के लिए।' }
+    { id: 'PRD-101', name: 'कैलिफ़्को रो+यूवी+एमएफ प्यूरीफायर', price: 14999, originalPrice: 18999, rating: 4.8, image: 'https://images.unsplash.com/photo-1548839140-29a749e1cf4d?w=500&auto=format&fit=crop&q=60', desc: '100% शुद्धता, 12 लीटर क्षमता, कॉपर टेक्नोलॉजी के साथ।' },
+    { id: 'PRD-102', name: 'कैलिफ़्को अल्कलाइन स्मार्ट आरओ', price: 18500, originalPrice: 22000, rating: 4.9, image: 'https://images.unsplash.com/photo-1584551246679-0daf3d275d0f?w=500&auto=format&fit=crop&q=60', desc: 'पीएच (pH) संतुलन और मिनरल बूस्टर तकनीक।' },
+    { id: 'PRD-103', name: 'कमर्शियल आरओ प्लांट (50 LPH)', price: 45000, originalPrice: 52000, rating: 4.7, image: 'https://images.unsplash.com/photo-1585435557343-3b092031a831?w=500&auto=format&fit=crop&q=60', desc: 'ऑफिस, होटल और स्कूलों के लिए उच्च क्षमता वाला जल शोधक।' },
+    { id: 'PRD-104', name: 'कैलिफ़्को यूवी वाटर डिस्पेंसर', price: 12499, originalPrice: 15000, rating: 4.6, image: 'https://images.unsplash.com/photo-1523362628745-0c100150b504?w=500&auto=format&fit=crop&q=60', desc: 'गर्म, ठंडा और सामान्य पानी एक ही स्पर्श में।' },
+    { id: 'PRD-105', name: 'रिप्लेसमेंट सेडिमेंट फिल्टर कार्ट्रिज', price: 1200, originalPrice: 1500, rating: 4.5, image: 'https://images.unsplash.com/photo-1616401784845-180882ba9ba8?w=500&auto=format&fit=crop&q=60', desc: 'आसानी से बदलने योग्य उच्च गुणवत्ता वाला फ़िल्टर।' },
+    { id: 'PRD-106', name: 'आरओ मेम्ब्रेन 100 GPD', price: 2499, originalPrice: 3000, rating: 4.8, image: 'https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=500&auto=format&fit=crop&q=60', desc: 'हाई टीडीएस रिमूवल और लंबी उम्र के लिए।' }
   ];
 
   const addToCart = (prod) => {
@@ -121,8 +121,8 @@ export default function CustomerPortal({ onBackToRoleSelect }) {
                 {products.map((prod) => (
                   <div key={prod.id} className="bg-white rounded-xl border border-zinc-200/80 p-5 flex flex-col justify-between hover:border-emerald-500/50 hover:shadow-md transition-all group">
                     <div className="space-y-4">
-                      <div className="w-full h-36 bg-zinc-50 rounded-lg flex items-center justify-center text-5xl group-hover:scale-105 transition-transform border border-zinc-100">
-                        {prod.image}
+                      <div className="w-full h-36 bg-zinc-50 rounded-lg overflow-hidden border border-zinc-100 flex items-center justify-center">
+                        <img src={prod.image} alt={prod.name} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
                       </div>
                       <div className="space-y-1.5">
                         <div className="flex items-center justify-between">
