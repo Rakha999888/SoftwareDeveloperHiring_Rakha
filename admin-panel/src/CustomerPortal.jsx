@@ -202,7 +202,27 @@ export default function CustomerPortal({ onBackToRoleSelect }) {
 
                 <div className="space-y-1.5">
                   <label className="text-xs font-semibold text-zinc-700"> पूरा पता और पिनकोड</label>
-                  <textarea rows="3" placeholder="मकान नंबर, गली, क्षेत्र, शहर और पिनकोड" className="w-full bg-zinc-50 border border-zinc-200 rounded-lg p-3 text-xs font-medium focus:outline-none focus:ring-1 focus:ring-emerald-500"></textarea>
+                  <textarea rows="2" placeholder="मकान नंबर, गली, क्षेत्र, शहर और पिनकोड" className="w-full bg-zinc-50 border border-zinc-200 rounded-lg p-3 text-xs font-medium focus:outline-none focus:ring-1 focus:ring-emerald-500"></textarea>
+                </div>
+
+                <div className="space-y-1.5">
+                  <label className="text-xs font-semibold text-zinc-700 flex items-center justify-between">
+                    <span>सर्विस लोकेशन (OpenStreetMap / Geoapify)</span>
+                    <span className="text-[10px] text-emerald-600 font-bold">GPS Active</span>
+                  </label>
+                  <div className="w-full h-28 rounded-lg overflow-hidden border border-zinc-200">
+                    <iframe 
+                      title="OpenStreetMap"
+                      width="100%" 
+                      height="100%" 
+                      frameBorder="0" 
+                      scrolling="no" 
+                      marginHeight="0" 
+                      marginWidth="0" 
+                      src="https://www.openstreetmap.org/export/embed.html?bbox=77.1000%2C28.5000%2C77.3000%2C28.7000&layer=mapnik"
+                      style={{ border: 0 }}
+                    ></iframe>
+                  </div>
                 </div>
 
                 <button 
