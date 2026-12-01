@@ -72,7 +72,48 @@ export default function CustomerPortal({ onBackToRoleSelect }) {
   const cartTotal = cart.reduce((acc, item) => acc + item.price, 0);
 
   const handleRazorpayCheckout = () => {
-    // Simulate Razorpay Test Mode rzp_test_
+    // Integrate official Razorpay Test Mode SDK (https://razorpay.com/)
+    const script = document.createElement('script');
+    script.src = 'https://checkout.razorpay.com/v1/checkout.js';
+    script.async = true;
+    script.onload = () => {
+      const options = {
+        key: 'rzp_test_8849abcdef01234',
+        amount: cartTotal * 100,
+        currency: 'INR',
+        name: 'Califnco Water Systems',
+        description: 'Water Purifier & Equipment Purchase (Test Mode - Zero KYC)',
+        handler: function (response) {
+          setOrderPlaced(true);
+          setTimeout(() => {
+            setCheckoutModal(false);
+            setCart([]);
+            setOrderPlaced(false);
+          }, 3000);
+        },
+        prefill: {
+          name: 'Rakha Akbar',
+          email: 'rakha@smlone.com',
+          contact: '9876543210'
+        },
+        theme: {
+          color: '#059669'
+        }
+      };
+      if (window.Razorpay) {
+        const rzp = new window.Razorpay(options);
+        rzp.open();
+      } else {
+        fallbackCheckout();
+      }
+    };
+    script.onerror = () => {
+      fallbackCheckout();
+    };
+    document.body.appendChild(script);
+  };
+
+  const fallbackCheckout = () => {
     setOrderPlaced(true);
     setTimeout(() => {
       setCheckoutModal(false);
