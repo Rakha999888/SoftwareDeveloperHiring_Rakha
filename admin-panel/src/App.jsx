@@ -74,7 +74,16 @@ export default function App() {
   return (
     <div className="min-h-screen bg-zinc-50 flex font-sans text-zinc-900 antialiased selection:bg-emerald-500 selection:text-white text-xs">
       {/* Sidebar */}
-      <aside className={`${sidebarOpen ? 'w-64' : 'w-20'} bg-zinc-950 text-zinc-300 flex flex-col border-r border-zinc-800 transition-all duration-300 relative`}>
+      <aside className={`${sidebarOpen ? 'w-64' : 'w-20'} bg-zinc-950 text-zinc-300 flex flex-col border-r border-zinc-800 transition-all duration-300 relative group`}>
+        {/* Floating Centered Edge Toggle Button */}
+        <button 
+          onClick={() => setSidebarOpen(!sidebarOpen)}
+          className="absolute -right-3 top-1/2 -translate-y-1/2 w-6 h-6 bg-zinc-900 border border-zinc-700 text-zinc-300 hover:text-white rounded-full flex items-center justify-center shadow-md hover:bg-zinc-800 transition-all z-30"
+          title={sidebarOpen ? "बंद करें" : "खोलें"}
+        >
+          {sidebarOpen ? <X size={12} /> : <Menu size={12} />}
+        </button>
+
         <div className="p-5 border-b border-zinc-800/80 flex items-center justify-between">
           <div className="flex items-center gap-3 overflow-hidden">
             <div className="w-8 h-8 rounded-lg bg-emerald-600 text-white flex items-center justify-center font-bold tracking-wider text-xs shadow-sm shrink-0">
@@ -87,13 +96,6 @@ export default function App() {
               </div>
             )}
           </div>
-          <button 
-            onClick={() => setSidebarOpen(!sidebarOpen)}
-            className="p-1.5 hover:bg-zinc-800 rounded-lg text-zinc-400 hover:text-white transition-colors shrink-0"
-            title={sidebarOpen ? "बंद करें" : "खोलें"}
-          >
-            {sidebarOpen ? <X size={16} /> : <Menu size={16} />}
-          </button>
         </div>
 
         <nav className="flex-1 p-3 space-y-1">
@@ -178,13 +180,6 @@ export default function App() {
         {/* Header */}
         <header className="bg-white border-b border-zinc-200 h-16 px-6 flex items-center justify-between shadow-2xs">
           <div className="flex items-center gap-3">
-            <button 
-              onClick={() => setSidebarOpen(!sidebarOpen)}
-              className="p-1.5 hover:bg-zinc-100 rounded-lg text-zinc-600 transition-colors"
-              title="मेन्यू टॉगल"
-            >
-              <Menu size={18} />
-            </button>
             <div>
               <h2 className="text-xs font-bold text-zinc-900 tracking-tight">
                 {activeTab === 'orders' && 'ग्राहक और बी2बी ऑर्डर प्रबंधन'}
