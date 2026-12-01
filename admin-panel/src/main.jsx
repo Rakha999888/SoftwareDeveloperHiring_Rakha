@@ -3,8 +3,21 @@ import ReactDOM from 'react-dom/client'
 import App from './App.jsx'
 import './index.css'
 
-ReactDOM.createRoot(document.getElementById('root')).render(
-  <React.StrictMode>
-    <App />
-  </React.StrictMode>,
-)
+document.addEventListener('DOMContentLoaded', () => {
+  const rootElement = document.getElementById('root');
+  if (rootElement && !rootElement._reactRootContainer) {
+    ReactDOM.createRoot(rootElement).render(<App />);
+  }
+});
+
+// Fallback if DOM already loaded
+if (document.readyState === 'complete' || document.readyState === 'interactive') {
+  const rootElement = document.getElementById('root');
+  if (rootElement) {
+    try {
+      ReactDOM.createRoot(rootElement).render(<App />);
+    } catch (e) {
+      console.error(e);
+    }
+  }
+}
