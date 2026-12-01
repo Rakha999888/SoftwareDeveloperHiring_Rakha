@@ -1,0 +1,542 @@
+[
+  {
+    "id": "prod_001",
+    "name": "PureFlow Spare Parts Model-001",
+    "category": "Spare Parts",
+    "price": 12296,
+    "wholesalePrice": 9222,
+    "image": "https://images.unsplash.com/photo-1527661591475-527312dd65f5?w=500",
+    "description": "High quality spare parts with advanced filtration technology and 1-year warranty.",
+    "stock": 48
+  },
+  {
+    "id": "prod_002",
+    "name": "PurePulse Water Purifier (RO) Model-002",
+    "category": "Water Purifier (RO)",
+    "price": 15615,
+    "wholesalePrice": 11711,
+    "image": "https://images.unsplash.com/photo-1563770660941-20978e870e26?w=500",
+    "description": "High quality water purifier (ro) with advanced filtration technology and 1-year warranty.",
+    "stock": 124
+  },
+  {
+    "id": "prod_003",
+    "name": "HydroClean Water Purifier (RO) Model-003",
+    "category": "Water Purifier (RO)",
+    "price": 14490,
+    "wholesalePrice": 10867,
+    "image": "https://images.unsplash.com/photo-1585435557343-3b092031a831?w=500",
+    "description": "High quality water purifier (ro) with advanced filtration technology and 1-year warranty.",
+    "stock": 170
+  },
+  {
+    "id": "prod_004",
+    "name": "CrystalClear Filter Cartridge Model-004",
+    "category": "Filter Cartridge",
+    "price": 9478,
+    "wholesalePrice": 7108,
+    "image": "https://images.unsplash.com/photo-1548839140-29a749e1cf4d?w=500",
+    "description": "High quality filter cartridge with advanced filtration technology and 1-year warranty.",
+    "stock": 71
+  },
+  {
+    "id": "prod_005",
+    "name": "HydroClean Water Purifier (RO) Model-005",
+    "category": "Water Purifier (RO)",
+    "price": 9248,
+    "wholesalePrice": 6936,
+    "image": "https://images.unsplash.com/photo-1585435557343-3b092031a831?w=500",
+    "description": "High quality water purifier (ro) with advanced filtration technology and 1-year warranty.",
+    "stock": 97
+  },
+  {
+    "id": "prod_006",
+    "name": "PureFlow Spare Parts Model-006",
+    "category": "Spare Parts",
+    "price": 13719,
+    "wholesalePrice": 10289,
+    "image": "https://images.unsplash.com/photo-1527661591475-527312dd65f5?w=500",
+    "description": "High quality spare parts with advanced filtration technology and 1-year warranty.",
+    "stock": 188
+  },
+  {
+    "id": "prod_007",
+    "name": "HydroClean Water Pump Model-007",
+    "category": "Water Pump",
+    "price": 23735,
+    "wholesalePrice": 17801,
+    "image": "https://images.unsplash.com/photo-1548839140-29a749e1cf4d?w=500",
+    "description": "High quality water pump with advanced filtration technology and 1-year warranty.",
+    "stock": 126
+  },
+  {
+    "id": "prod_008",
+    "name": "PurePulse Water Purifier (RO) Model-008",
+    "category": "Water Purifier (RO)",
+    "price": 15085,
+    "wholesalePrice": 11313,
+    "image": "https://images.unsplash.com/photo-1548839140-29a749e1cf4d?w=500",
+    "description": "High quality water purifier (ro) with advanced filtration technology and 1-year warranty.",
+    "stock": 109
+  },
+  {
+    "id": "prod_009",
+    "name": "PurePulse Spare Parts Model-009",
+    "category": "Spare Parts",
+    "price": 15118,
+    "wholesalePrice": 11338,
+    "image": "https://images.unsplash.com/photo-1548839140-29a749e1cf4d?w=500",
+    "description": "High quality spare parts with advanced filtration technology and 1-year warranty.",
+    "stock": 41
+  },
+  {
+    "id": "prod_010",
+    "name": "Aquagard Filter Cartridge Model-010",
+    "category": "Filter Cartridge",
+    "price": 4359,
+    "wholesalePrice": 3269,
+    "image": "https://images.unsplash.com/photo-1527661591475-527312dd65f5?w=500",
+    "description": "High quality filter cartridge with advanced filtration technology and 1-year warranty.",
+    "stock": 51
+  },
+  {
+    "id": "prod_011",
+    "name": "Aquagard Spare Parts Model-011",
+    "category": "Spare Parts",
+    "price": 3630,
+    "wholesalePrice": 2722,
+    "image": "https://images.unsplash.com/photo-1548839140-29a749e1cf4d?w=500",
+    "description": "High quality spare parts with advanced filtration technology and 1-year warranty.",
+    "stock": 77
+  },
+  {
+    "id": "prod_012",
+    "name": "PureFlow Water Purifier (RO) Model-012",
+    "category": "Water Purifier (RO)",
+    "price": 20233,
+    "wholesalePrice": 15174,
+    "image": "https://images.unsplash.com/photo-1585435557343-3b092031a831?w=500",
+    "description": "High quality water purifier (ro) with advanced filtration technology and 1-year warranty.",
+    "stock": 24
+  },
+  {
+    "id": "prod_013",
+    "name": "Aquagard Water Pump Model-013",
+    "category": "Water Pump",
+    "price": 16734,
+    "wholesalePrice": 12550,
+    "image": "https://images.unsplash.com/photo-1548839140-29a749e1cf4d?w=500",
+    "description": "High quality water pump with advanced filtration technology and 1-year warranty.",
+    "stock": 116
+  },
+  {
+    "id": "prod_014",
+    "name": "PurePulse Water Pump Model-014",
+    "category": "Water Pump",
+    "price": 12284,
+    "wholesalePrice": 9213,
+    "image": "https://images.unsplash.com/photo-1548839140-29a749e1cf4d?w=500",
+    "description": "High quality water pump with advanced filtration technology and 1-year warranty.",
+    "stock": 50
+  },
+  {
+    "id": "prod_015",
+    "name": "PureFlow Filter Cartridge Model-015",
+    "category": "Filter Cartridge",
+    "price": 20692,
+    "wholesalePrice": 15519,
+    "image": "https://images.unsplash.com/photo-1548839140-29a749e1cf4d?w=500",
+    "description": "High quality filter cartridge with advanced filtration technology and 1-year warranty.",
+    "stock": 91
+  },
+  {
+    "id": "prod_016",
+    "name": "PurePulse Water Dispenser Model-016",
+    "category": "Water Dispenser",
+    "price": 9799,
+    "wholesalePrice": 7349,
+    "image": "https://images.unsplash.com/photo-1563770660941-20978e870e26?w=500",
+    "description": "High quality water dispenser with advanced filtration technology and 1-year warranty.",
+    "stock": 49
+  },
+  {
+    "id": "prod_017",
+    "name": "PurePulse Water Pump Model-017",
+    "category": "Water Pump",
+    "price": 22343,
+    "wholesalePrice": 16757,
+    "image": "https://images.unsplash.com/photo-1585435557343-3b092031a831?w=500",
+    "description": "High quality water pump with advanced filtration technology and 1-year warranty.",
+    "stock": 159
+  },
+  {
+    "id": "prod_018",
+    "name": "AquaShield Water Pump Model-018",
+    "category": "Water Pump",
+    "price": 13116,
+    "wholesalePrice": 9837,
+    "image": "https://images.unsplash.com/photo-1585435557343-3b092031a831?w=500",
+    "description": "High quality water pump with advanced filtration technology and 1-year warranty.",
+    "stock": 29
+  },
+  {
+    "id": "prod_019",
+    "name": "PureFlow Filter Cartridge Model-019",
+    "category": "Filter Cartridge",
+    "price": 17813,
+    "wholesalePrice": 13359,
+    "image": "https://images.unsplash.com/photo-1548839140-29a749e1cf4d?w=500",
+    "description": "High quality filter cartridge with advanced filtration technology and 1-year warranty.",
+    "stock": 37
+  },
+  {
+    "id": "prod_020",
+    "name": "Aquagard Water Purifier (RO) Model-020",
+    "category": "Water Purifier (RO)",
+    "price": 11656,
+    "wholesalePrice": 8742,
+    "image": "https://images.unsplash.com/photo-1563770660941-20978e870e26?w=500",
+    "description": "High quality water purifier (ro) with advanced filtration technology and 1-year warranty.",
+    "stock": 32
+  },
+  {
+    "id": "prod_021",
+    "name": "HydroClean Filter Cartridge Model-021",
+    "category": "Filter Cartridge",
+    "price": 3600,
+    "wholesalePrice": 2700,
+    "image": "https://images.unsplash.com/photo-1563770660941-20978e870e26?w=500",
+    "description": "High quality filter cartridge with advanced filtration technology and 1-year warranty.",
+    "stock": 153
+  },
+  {
+    "id": "prod_022",
+    "name": "PurePulse Water Dispenser Model-022",
+    "category": "Water Dispenser",
+    "price": 20522,
+    "wholesalePrice": 15391,
+    "image": "https://images.unsplash.com/photo-1585435557343-3b092031a831?w=500",
+    "description": "High quality water dispenser with advanced filtration technology and 1-year warranty.",
+    "stock": 53
+  },
+  {
+    "id": "prod_023",
+    "name": "PurePulse Water Pump Model-023",
+    "category": "Water Pump",
+    "price": 19275,
+    "wholesalePrice": 14456,
+    "image": "https://images.unsplash.com/photo-1548839140-29a749e1cf4d?w=500",
+    "description": "High quality water pump with advanced filtration technology and 1-year warranty.",
+    "stock": 83
+  },
+  {
+    "id": "prod_024",
+    "name": "CrystalClear Water Pump Model-024",
+    "category": "Water Pump",
+    "price": 18559,
+    "wholesalePrice": 13919,
+    "image": "https://images.unsplash.com/photo-1585435557343-3b092031a831?w=500",
+    "description": "High quality water pump with advanced filtration technology and 1-year warranty.",
+    "stock": 190
+  },
+  {
+    "id": "prod_025",
+    "name": "PurePulse Water Dispenser Model-025",
+    "category": "Water Dispenser",
+    "price": 2614,
+    "wholesalePrice": 1960,
+    "image": "https://images.unsplash.com/photo-1548839140-29a749e1cf4d?w=500",
+    "description": "High quality water dispenser with advanced filtration technology and 1-year warranty.",
+    "stock": 129
+  },
+  {
+    "id": "prod_026",
+    "name": "AquaShield Filter Cartridge Model-026",
+    "category": "Filter Cartridge",
+    "price": 5894,
+    "wholesalePrice": 4420,
+    "image": "https://images.unsplash.com/photo-1585435557343-3b092031a831?w=500",
+    "description": "High quality filter cartridge with advanced filtration technology and 1-year warranty.",
+    "stock": 150
+  },
+  {
+    "id": "prod_027",
+    "name": "PureFlow Water Dispenser Model-027",
+    "category": "Water Dispenser",
+    "price": 3730,
+    "wholesalePrice": 2797,
+    "image": "https://images.unsplash.com/photo-1527661591475-527312dd65f5?w=500",
+    "description": "High quality water dispenser with advanced filtration technology and 1-year warranty.",
+    "stock": 152
+  },
+  {
+    "id": "prod_028",
+    "name": "AquaShield Water Pump Model-028",
+    "category": "Water Pump",
+    "price": 23943,
+    "wholesalePrice": 17957,
+    "image": "https://images.unsplash.com/photo-1585435557343-3b092031a831?w=500",
+    "description": "High quality water pump with advanced filtration technology and 1-year warranty.",
+    "stock": 65
+  },
+  {
+    "id": "prod_029",
+    "name": "CrystalClear Water Purifier (RO) Model-029",
+    "category": "Water Purifier (RO)",
+    "price": 17703,
+    "wholesalePrice": 13277,
+    "image": "https://images.unsplash.com/photo-1585435557343-3b092031a831?w=500",
+    "description": "High quality water purifier (ro) with advanced filtration technology and 1-year warranty.",
+    "stock": 117
+  },
+  {
+    "id": "prod_030",
+    "name": "AquaShield Water Purifier (RO) Model-030",
+    "category": "Water Purifier (RO)",
+    "price": 8312,
+    "wholesalePrice": 6234,
+    "image": "https://images.unsplash.com/photo-1563770660941-20978e870e26?w=500",
+    "description": "High quality water purifier (ro) with advanced filtration technology and 1-year warranty.",
+    "stock": 173
+  },
+  {
+    "id": "prod_031",
+    "name": "PureFlow Water Purifier (RO) Model-031",
+    "category": "Water Purifier (RO)",
+    "price": 5655,
+    "wholesalePrice": 4241,
+    "image": "https://images.unsplash.com/photo-1563770660941-20978e870e26?w=500",
+    "description": "High quality water purifier (ro) with advanced filtration technology and 1-year warranty.",
+    "stock": 155
+  },
+  {
+    "id": "prod_032",
+    "name": "PurePulse Water Dispenser Model-032",
+    "category": "Water Dispenser",
+    "price": 5339,
+    "wholesalePrice": 4004,
+    "image": "https://images.unsplash.com/photo-1585435557343-3b092031a831?w=500",
+    "description": "High quality water dispenser with advanced filtration technology and 1-year warranty.",
+    "stock": 178
+  },
+  {
+    "id": "prod_033",
+    "name": "CrystalClear Spare Parts Model-033",
+    "category": "Spare Parts",
+    "price": 17552,
+    "wholesalePrice": 13164,
+    "image": "https://images.unsplash.com/photo-1585435557343-3b092031a831?w=500",
+    "description": "High quality spare parts with advanced filtration technology and 1-year warranty.",
+    "stock": 56
+  },
+  {
+    "id": "prod_034",
+    "name": "Aquagard Filter Cartridge Model-034",
+    "category": "Filter Cartridge",
+    "price": 18538,
+    "wholesalePrice": 13903,
+    "image": "https://images.unsplash.com/photo-1563770660941-20978e870e26?w=500",
+    "description": "High quality filter cartridge with advanced filtration technology and 1-year warranty.",
+    "stock": 178
+  },
+  {
+    "id": "prod_035",
+    "name": "Aquagard Filter Cartridge Model-035",
+    "category": "Filter Cartridge",
+    "price": 7405,
+    "wholesalePrice": 5553,
+    "image": "https://images.unsplash.com/photo-1548839140-29a749e1cf4d?w=500",
+    "description": "High quality filter cartridge with advanced filtration technology and 1-year warranty.",
+    "stock": 163
+  },
+  {
+    "id": "prod_036",
+    "name": "Aquagard Water Pump Model-036",
+    "category": "Water Pump",
+    "price": 24880,
+    "wholesalePrice": 18660,
+    "image": "https://images.unsplash.com/photo-1527661591475-527312dd65f5?w=500",
+    "description": "High quality water pump with advanced filtration technology and 1-year warranty.",
+    "stock": 131
+  },
+  {
+    "id": "prod_037",
+    "name": "PureFlow Water Dispenser Model-037",
+    "category": "Water Dispenser",
+    "price": 18497,
+    "wholesalePrice": 13872,
+    "image": "https://images.unsplash.com/photo-1527661591475-527312dd65f5?w=500",
+    "description": "High quality water dispenser with advanced filtration technology and 1-year warranty.",
+    "stock": 183
+  },
+  {
+    "id": "prod_038",
+    "name": "PurePulse Water Pump Model-038",
+    "category": "Water Pump",
+    "price": 10694,
+    "wholesalePrice": 8020,
+    "image": "https://images.unsplash.com/photo-1527661591475-527312dd65f5?w=500",
+    "description": "High quality water pump with advanced filtration technology and 1-year warranty.",
+    "stock": 169
+  },
+  {
+    "id": "prod_039",
+    "name": "AquaShield Filter Cartridge Model-039",
+    "category": "Filter Cartridge",
+    "price": 6631,
+    "wholesalePrice": 4973,
+    "image": "https://images.unsplash.com/photo-1585435557343-3b092031a831?w=500",
+    "description": "High quality filter cartridge with advanced filtration technology and 1-year warranty.",
+    "stock": 141
+  },
+  {
+    "id": "prod_040",
+    "name": "AquaShield Water Pump Model-040",
+    "category": "Water Pump",
+    "price": 7270,
+    "wholesalePrice": 5452,
+    "image": "https://images.unsplash.com/photo-1527661591475-527312dd65f5?w=500",
+    "description": "High quality water pump with advanced filtration technology and 1-year warranty.",
+    "stock": 108
+  },
+  {
+    "id": "prod_041",
+    "name": "HydroClean Water Purifier (RO) Model-041",
+    "category": "Water Purifier (RO)",
+    "price": 22024,
+    "wholesalePrice": 16518,
+    "image": "https://images.unsplash.com/photo-1548839140-29a749e1cf4d?w=500",
+    "description": "High quality water purifier (ro) with advanced filtration technology and 1-year warranty.",
+    "stock": 61
+  },
+  {
+    "id": "prod_042",
+    "name": "Aquagard Spare Parts Model-042",
+    "category": "Spare Parts",
+    "price": 10784,
+    "wholesalePrice": 8088,
+    "image": "https://images.unsplash.com/photo-1585435557343-3b092031a831?w=500",
+    "description": "High quality spare parts with advanced filtration technology and 1-year warranty.",
+    "stock": 62
+  },
+  {
+    "id": "prod_043",
+    "name": "PureFlow Filter Cartridge Model-043",
+    "category": "Filter Cartridge",
+    "price": 10659,
+    "wholesalePrice": 7994,
+    "image": "https://images.unsplash.com/photo-1585435557343-3b092031a831?w=500",
+    "description": "High quality filter cartridge with advanced filtration technology and 1-year warranty.",
+    "stock": 38
+  },
+  {
+    "id": "prod_044",
+    "name": "CrystalClear Water Dispenser Model-044",
+    "category": "Water Dispenser",
+    "price": 15189,
+    "wholesalePrice": 11391,
+    "image": "https://images.unsplash.com/photo-1563770660941-20978e870e26?w=500",
+    "description": "High quality water dispenser with advanced filtration technology and 1-year warranty.",
+    "stock": 110
+  },
+  {
+    "id": "prod_045",
+    "name": "CrystalClear Water Pump Model-045",
+    "category": "Water Pump",
+    "price": 1842,
+    "wholesalePrice": 1381,
+    "image": "https://images.unsplash.com/photo-1585435557343-3b092031a831?w=500",
+    "description": "High quality water pump with advanced filtration technology and 1-year warranty.",
+    "stock": 55
+  },
+  {
+    "id": "prod_046",
+    "name": "Aquagard Water Purifier (RO) Model-046",
+    "category": "Water Purifier (RO)",
+    "price": 9293,
+    "wholesalePrice": 6969,
+    "image": "https://images.unsplash.com/photo-1563770660941-20978e870e26?w=500",
+    "description": "High quality water purifier (ro) with advanced filtration technology and 1-year warranty.",
+    "stock": 105
+  },
+  {
+    "id": "prod_047",
+    "name": "PureFlow Water Purifier (RO) Model-047",
+    "category": "Water Purifier (RO)",
+    "price": 3442,
+    "wholesalePrice": 2581,
+    "image": "https://images.unsplash.com/photo-1563770660941-20978e870e26?w=500",
+    "description": "High quality water purifier (ro) with advanced filtration technology and 1-year warranty.",
+    "stock": 57
+  },
+  {
+    "id": "prod_048",
+    "name": "PurePulse Water Pump Model-048",
+    "category": "Water Pump",
+    "price": 17749,
+    "wholesalePrice": 13311,
+    "image": "https://images.unsplash.com/photo-1548839140-29a749e1cf4d?w=500",
+    "description": "High quality water pump with advanced filtration technology and 1-year warranty.",
+    "stock": 26
+  },
+  {
+    "id": "prod_049",
+    "name": "HydroClean Water Dispenser Model-049",
+    "category": "Water Dispenser",
+    "price": 19596,
+    "wholesalePrice": 14697,
+    "image": "https://images.unsplash.com/photo-1563770660941-20978e870e26?w=500",
+    "description": "High quality water dispenser with advanced filtration technology and 1-year warranty.",
+    "stock": 82
+  },
+  {
+    "id": "prod_050",
+    "name": "PureFlow Water Pump Model-050",
+    "category": "Water Pump",
+    "price": 16515,
+    "wholesalePrice": 12386,
+    "image": "https://images.unsplash.com/photo-1527661591475-527312dd65f5?w=500",
+    "description": "High quality water pump with advanced filtration technology and 1-year warranty.",
+    "stock": 156
+  },
+  {
+    "id": "prod_051",
+    "name": "AquaShield Water Dispenser Model-051",
+    "category": "Water Dispenser",
+    "price": 18854,
+    "wholesalePrice": 14140,
+    "image": "https://images.unsplash.com/photo-1563770660941-20978e870e26?w=500",
+    "description": "High quality water dispenser with advanced filtration technology and 1-year warranty.",
+    "stock": 98
+  },
+  {
+    "id": "prod_052",
+    "name": "PureFlow Water Purifier (RO) Model-052",
+    "category": "Water Purifier (RO)",
+    "price": 19649,
+    "wholesalePrice": 14736,
+    "image": "https://images.unsplash.com/photo-1563770660941-20978e870e26?w=500",
+    "description": "High quality water purifier (ro) with advanced filtration technology and 1-year warranty.",
+    "stock": 94
+  },
+  {
+    "id": "prod_053",
+    "name": "HydroClean Water Purifier (RO) Model-053",
+    "category": "Water Purifier (RO)",
+    "price": 21265,
+    "wholesalePrice": 15948,
+    "image": "https://images.unsplash.com/photo-1563770660941-20978e870e26?w=500",
+    "description": "High quality water purifier (ro) with advanced filtration technology and 1-year warranty.",
+    "stock": 47
+  },
+  {
+    "id": "prod_054",
+    "name": "PurePulse Water Purifier (RO) Model-054",
+    "category": "Water Purifier (RO)",
+    "price": 8437,
+    "wholesalePrice": 6327,
+    "image": "https://images.unsplash.com/photo-1585435557343-3b092031a831?w=500",
+    "description": "High quality water purifier (ro) with advanced filtration technology and 1-year warranty.",
+    "stock": 126
+  }
+]
