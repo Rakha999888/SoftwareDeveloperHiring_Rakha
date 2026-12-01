@@ -1,12 +1,14 @@
 import React, { useState } from 'react';
 import { 
   ShoppingCart, Users, Wrench, Package, 
-  LogOut, Search, RefreshCw, Plus, Trash2
+  LogOut, Search, RefreshCw, Plus, Trash2,
+  Menu, X
 } from 'lucide-react';
 
 export default function App() {
   const [activeTab, setActiveTab] = useState('orders');
   const [searchTerm, setSearchTerm] = useState('');
+  const [sidebarOpen, setSidebarOpen] = useState(true);
 
   // Water Purifier Enterprise OS - India Region (Pure Hindi UI & INR Currency)
   const [orders, setOrders] = useState([
@@ -30,7 +32,7 @@ export default function App() {
     { id: 'SKU-001', name: 'एक्वाशील्ड आरओ मॉडल-001', category: 'आरओ सिस्टम', price: '₹18,500', dealerPrice: '₹14,200', stock: '142 यूनिट' },
     { id: 'SKU-012', name: 'प्योरक्लीन डिस्पेंसर मॉडल-012', category: 'वाटर डिस्पेंसर', price: '₹12,800', dealerPrice: '₹9,900', stock: '85 यूनिट' },
     { id: 'SKU-X2', name: 'हाइड्रोक्लीन औद्योगिक आरओ-एक्स2', category: 'कमर्शियल आरओ', price: '₹1,45,000', dealerPrice: '₹1,20,000', stock: '12 यूनिट' },
-    { id: 'SKU-F5', name: 'कार्बन ब्लॉक रिप्लेसमेंट फ़िल्टर', category: 'सպेयर पार्ट्स', price: '₹1,500', dealerPrice: '₹1,100', stock: '520 यूनिट' },
+    { id: 'SKU-F5', name: 'कार्बन ब्लॉक रिप्लेसमेंट फ़िल्टर', category: 'स्पेयर पार्ट्स', price: '₹1,500', dealerPrice: '₹1,100', stock: '520 यूनिट' },
   ]);
 
   const [newProduct, setNewProduct] = useState({ name: '', category: 'आरओ सिस्टम', price: '', dealerPrice: '', stock: '' });
@@ -72,84 +74,102 @@ export default function App() {
   return (
     <div className="min-h-screen bg-zinc-50 flex font-sans text-zinc-900 antialiased selection:bg-emerald-500 selection:text-white text-xs">
       {/* Sidebar */}
-      <aside className="w-64 bg-zinc-950 text-zinc-300 flex flex-col border-r border-zinc-800">
-        <div className="p-5 border-b border-zinc-800/80">
-          <div className="flex items-center gap-3">
-            <div className="w-8 h-8 rounded-lg bg-emerald-600 text-white flex items-center justify-center font-bold tracking-wider text-xs shadow-sm">
+      <aside className={`${sidebarOpen ? 'w-64' : 'w-20'} bg-zinc-950 text-zinc-300 flex flex-col border-r border-zinc-800 transition-all duration-300 relative`}>
+        <div className="p-5 border-b border-zinc-800/80 flex items-center justify-between">
+          <div className="flex items-center gap-3 overflow-hidden">
+            <div className="w-8 h-8 rounded-lg bg-emerald-600 text-white flex items-center justify-center font-bold tracking-wider text-xs shadow-sm shrink-0">
               CF
             </div>
-            <div>
-              <h1 className="text-xs font-bold text-white tracking-wide">कैलिफ़्को इंडिया</h1>
-              <p className="text-[11px] text-zinc-400 font-medium">वाटर प्यूरीफायर ओएस</p>
-            </div>
+            {sidebarOpen && (
+              <div className="truncate">
+                <h1 className="text-xs font-bold text-white tracking-wide truncate">कैलिफ़्को इंडिया</h1>
+                <p className="text-[11px] text-zinc-400 font-medium truncate">वाटर प्यूरीफायर ओएस</p>
+              </div>
+            )}
           </div>
+          <button 
+            onClick={() => setSidebarOpen(!sidebarOpen)}
+            className="p-1.5 hover:bg-zinc-800 rounded-lg text-zinc-400 hover:text-white transition-colors shrink-0"
+            title={sidebarOpen ? "बंद करें" : "खोलें"}
+          >
+            {sidebarOpen ? <X size={16} /> : <Menu size={16} />}
+          </button>
         </div>
 
         <nav className="flex-1 p-3 space-y-1">
-          <div className="px-3 py-2 text-[10px] font-bold text-zinc-500 uppercase tracking-wider">मुख्य नेविगेशन</div>
+          {sidebarOpen && <div className="px-3 py-2 text-[10px] font-bold text-zinc-500 uppercase tracking-wider">मुख्य नेविगेशन</div>}
+          
           <button
             onClick={() => setActiveTab('orders')}
-            className={`w-full flex items-center gap-2.5 px-3 py-2 rounded-lg text-xs font-medium transition-all ${
+            className={`w-full flex items-center gap-2.5 px-3 py-2.5 rounded-lg text-xs font-medium transition-all ${
               activeTab === 'orders' 
                 ? 'bg-zinc-800 text-white font-semibold shadow-xs border-l-2 border-emerald-500' 
                 : 'hover:bg-zinc-900 text-zinc-400 hover:text-zinc-200'
             }`}
+            title="ऑर्डर और लेनदेन"
           >
-            <ShoppingCart size={15} className={activeTab === 'orders' ? 'text-emerald-400' : 'text-zinc-500'} /> 
-            <span>ऑर्डर और लेनदेन</span>
-            <span className="ml-auto bg-zinc-800 text-zinc-300 px-2 py-0.5 rounded-md font-mono font-bold text-[10px]">{orders.length}</span>
+            <ShoppingCart size={16} className={`${activeTab === 'orders' ? 'text-emerald-400' : 'text-zinc-500'} shrink-0`} /> 
+            {sidebarOpen && <span className="truncate">ऑर्डर और लेनदेन</span>}
+            {sidebarOpen && <span className="ml-auto bg-zinc-800 text-zinc-300 px-2 py-0.5 rounded-md font-mono font-bold text-[10px]">{orders.length}</span>}
           </button>
 
           <button
             onClick={() => setActiveTab('dealers')}
-            className={`w-full flex items-center gap-2.5 px-3 py-2 rounded-lg text-xs font-medium transition-all ${
+            className={`w-full flex items-center gap-2.5 px-3 py-2.5 rounded-lg text-xs font-medium transition-all ${
               activeTab === 'dealers' 
                 ? 'bg-zinc-800 text-white font-semibold shadow-xs border-l-2 border-emerald-500' 
                 : 'hover:bg-zinc-900 text-zinc-400 hover:text-zinc-200'
             }`}
+            title="डीलर सत्यापन"
           >
-            <Users size={15} className={activeTab === 'dealers' ? 'text-emerald-400' : 'text-zinc-500'} /> 
-            <span>डीलर सत्यापन</span>
-            <span className="ml-auto bg-amber-500/15 text-amber-400 px-2 py-0.5 rounded-md font-mono font-bold text-[10px]">
-              {dealers.filter(d => d.status === 'अनुमोदन लंबित').length}
-            </span>
+            <Users size={16} className={`${activeTab === 'dealers' ? 'text-emerald-400' : 'text-zinc-500'} shrink-0`} /> 
+            {sidebarOpen && <span className="truncate">डीलर सत्यापन</span>}
+            {sidebarOpen && (
+              <span className="ml-auto bg-amber-500/15 text-amber-400 px-2 py-0.5 rounded-md font-mono font-bold text-[10px]">
+                {dealers.filter(d => d.status === 'अनुमोदन लंबित').length}
+              </span>
+            )}
           </button>
 
           <button
             onClick={() => setActiveTab('products')}
-            className={`w-full flex items-center gap-2.5 px-3 py-2 rounded-lg text-xs font-medium transition-all ${
+            className={`w-full flex items-center gap-2.5 px-3 py-2.5 rounded-lg text-xs font-medium transition-all ${
               activeTab === 'products' 
                 ? 'bg-zinc-800 text-white font-semibold shadow-xs border-l-2 border-emerald-500' 
                 : 'hover:bg-zinc-900 text-zinc-400 hover:text-zinc-200'
             }`}
+            title="उत्पाद और एसकेयू"
           >
-            <Package size={15} className={activeTab === 'products' ? 'text-emerald-400' : 'text-zinc-500'} /> 
-            <span>उत्पाद और एसकेयू</span>
-            <span className="ml-auto bg-zinc-800 text-zinc-300 px-2 py-0.5 rounded-md font-mono font-bold text-[10px]">{products.length}</span>
+            <Package size={16} className={`${activeTab === 'products' ? 'text-emerald-400' : 'text-zinc-500'} shrink-0`} /> 
+            {sidebarOpen && <span className="truncate">उत्पाद और एसकेयू</span>}
+            {sidebarOpen && <span className="ml-auto bg-zinc-800 text-zinc-300 px-2 py-0.5 rounded-md font-mono font-bold text-[10px]">{products.length}</span>}
           </button>
 
           <button
             onClick={() => setActiveTab('services')}
-            className={`w-full flex items-center gap-2.5 px-3 py-2 rounded-lg text-xs font-medium transition-all ${
+            className={`w-full flex items-center gap-2.5 px-3 py-2.5 rounded-lg text-xs font-medium transition-all ${
               activeTab === 'services' 
                 ? 'bg-zinc-800 text-white font-semibold shadow-xs border-l-2 border-emerald-500' 
                 : 'hover:bg-zinc-900 text-zinc-400 hover:text-zinc-200'
             }`}
+            title="सर्विस टिकट"
           >
-            <Wrench size={15} className={activeTab === 'services' ? 'text-emerald-400' : 'text-zinc-500'} /> 
-            <span>सर्विस टिकट</span>
-            <span className="ml-auto bg-zinc-800 text-zinc-300 px-2 py-0.5 rounded-md font-mono font-bold text-[10px]">{services.length}</span>
+            <Wrench size={16} className={`${activeTab === 'services' ? 'text-emerald-400' : 'text-zinc-500'} shrink-0`} /> 
+            {sidebarOpen && <span className="truncate">सर्विस टिकट</span>}
+            {sidebarOpen && <span className="ml-auto bg-zinc-800 text-zinc-300 px-2 py-0.5 rounded-md font-mono font-bold text-[10px]">{services.length}</span>}
           </button>
         </nav>
 
         <div className="p-4 border-t border-zinc-800 flex items-center justify-between text-[11px] text-zinc-400 bg-zinc-900/40">
-          <div className="flex items-center gap-2">
-            <span className="w-2 h-2 rounded-full bg-emerald-500 shadow-sm animate-pulse"></span>
-            <span className="font-medium text-zinc-300">फ़ायरस्टोर कनेक्टेड</span>
+          <div className="flex items-center gap-2 truncate">
+            <span className="w-2 h-2 rounded-full bg-emerald-500 shadow-sm animate-pulse shrink-0"></span>
+            {sidebarOpen && <span className="font-medium text-zinc-300 truncate">फ़ायरस्टोर कनेक्टेड</span>}
           </div>
-          <button className="p-1.5 hover:bg-zinc-800 rounded-md text-zinc-400 hover:text-white transition-colors" title="लॉग आउट">
-            <LogOut size={14} />
-          </button>
+          {sidebarOpen && (
+            <button className="p-1.5 hover:bg-zinc-800 rounded-md text-zinc-400 hover:text-white transition-colors" title="लॉग आउट">
+              <LogOut size={14} />
+            </button>
+          )}
         </div>
       </aside>
 
@@ -157,14 +177,23 @@ export default function App() {
       <main className="flex-1 flex flex-col min-w-0 overflow-hidden">
         {/* Header */}
         <header className="bg-white border-b border-zinc-200 h-16 px-6 flex items-center justify-between shadow-2xs">
-          <div>
-            <h2 className="text-xs font-bold text-zinc-900 tracking-tight">
-              {activeTab === 'orders' && 'ग्राहक और बी2बी ऑर्डर प्रबंधन'}
-              {activeTab === 'dealers' && 'डीलर नेटवर्क सत्यापन और खाते'}
-              {activeTab === 'products' && 'उत्पाद सूची और एसकेयू प्रबंधन'}
-              {activeTab === 'services' && 'रखरखाव और सर्विस डिस्पैच हब'}
-            </h2>
-            <p className="text-[11px] text-zinc-500 mt-0.5">क्लाउड फ़ायरस्टोर रीयल-टाइम सिंक (मुद्रा: भारतीय रुपया ₹)</p>
+          <div className="flex items-center gap-3">
+            <button 
+              onClick={() => setSidebarOpen(!sidebarOpen)}
+              className="p-1.5 hover:bg-zinc-100 rounded-lg text-zinc-600 transition-colors"
+              title="मेन्यू टॉगल"
+            >
+              <Menu size={18} />
+            </button>
+            <div>
+              <h2 className="text-xs font-bold text-zinc-900 tracking-tight">
+                {activeTab === 'orders' && 'ग्राहक और बी2बी ऑर्डर प्रबंधन'}
+                {activeTab === 'dealers' && 'डीलर नेटवर्क सत्यापन और खाते'}
+                {activeTab === 'products' && 'उत्पाद सूची और एसकेयू प्रबंधन'}
+                {activeTab === 'services' && 'रखरखाव और सर्विस डिस्पैच हब'}
+              </h2>
+              <p className="text-[11px] text-zinc-500 mt-0.5">क्लाउड फ़ायरस्टोर रीयल-टाइम सिंक (मुद्रा: भारतीय रुपया ₹)</p>
+            </div>
           </div>
           <div className="flex items-center gap-3">
             <div className="relative">
