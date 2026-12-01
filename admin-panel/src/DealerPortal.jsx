@@ -6,10 +6,31 @@ export default function DealerPortal({ onBackToRoleSelect }) {
   const [orderSubmitted, setOrderSubmitted] = useState(false);
 
   const wholesaleProducts = [
-    { id: 'WHS-501', name: 'कैलिफ़्को कमर्शियल आरओ प्लांट (100 LPH)', retailPrice: 65000, dealerPrice: 48000, minQty: 2, stock: 45 },
-    { id: 'WHS-502', name: 'कैलिफ़्को यूवी वाटर डिस्पेंसर (थोक पैक)', retailPrice: 15000, dealerPrice: 10500, minQty: 5, stock: 120 },
-    { id: 'WHS-503', name: 'रो+यूवी+एमएफ घरेलू मॉडल (बल्क)', retailPrice: 14999, dealerPrice: 10200, minQty: 10, stock: 250 },
-    { id: 'WHS-504', name: 'रिप्लेसमेंट कार्ट्रिज सेट (10 पीस बॉक्स)', retailPrice: 5000, dealerPrice: 3200, minQty: 5, stock: 500 }
+    { id: 'WHS-501', name: 'कैलिफ़्को कमर्शियल आरओ प्लांट (100 LPH)', retailPrice: 22000, dealerPrice: 15399, minQty: 5, stock: 214 },
+    { id: 'WHS-502', name: 'कैलिफ़्को यूवी वाटर डिस्पेंसर (थोक पैक)', retailPrice: 48000, dealerPrice: 33600, minQty: 20, stock: 72 },
+    { id: 'WHS-503', name: 'रो+यूवी+एमएफ घरेलू मॉडल (बल्क)', retailPrice: 12000, dealerPrice: 8400, minQty: 2, stock: 150 },
+    { id: 'WHS-504', name: 'रिप्लेसमेंट कार्ट्रिज सेट (10 पीस बॉक्स)', retailPrice: 12000, dealerPrice: 8400, minQty: 5, stock: 438 },
+    { id: 'WHS-505', name: 'कैलिफ़्को अल्कलाइन स्मार्ट आरओ (बल्क 5 पैक)', retailPrice: 15000, dealerPrice: 10500, minQty: 5, stock: 187 },
+    { id: 'WHS-506', name: 'कैलिफ़्को कॉपर प्रो प्यूरीफायर (केस)', retailPrice: 12000, dealerPrice: 8400, minQty: 5, stock: 93 },
+    { id: 'WHS-507', name: 'आरओ मेम्ब्रेन 100 GPD (25 पीस कार्टन)', retailPrice: 12000, dealerPrice: 8400, minQty: 10, stock: 92 },
+    { id: 'WHS-508', name: 'बूस्टर पंप 100GPD (10 यूनिट बॉक्स)', retailPrice: 48000, dealerPrice: 33600, minQty: 5, stock: 464 },
+    { id: 'WHS-509', name: 'एसएमपीएस 24V एडॉप्टर (20 पीस)', retailPrice: 12000, dealerPrice: 8400, minQty: 5, stock: 452 },
+    { id: 'WHS-510', name: 'फूड ग्रेड ट्यूबिंग पाइप रोल (50 मीटर)', retailPrice: 65000, dealerPrice: 45500, minQty: 20, stock: 424 },
+    { id: 'WHS-511', name: 'यूएफ मेम्ब्रेन (20 पीस पैक)', retailPrice: 65000, dealerPrice: 45500, minQty: 2, stock: 181 },
+    { id: 'WHS-512', name: 'जिंक अल्कलाइन कार्ट्रिज (15 पीस)', retailPrice: 5000, dealerPrice: 3500, minQty: 20, stock: 224 },
+    { id: 'WHS-513', name: 'कैलिफ़्को 50LPH कमर्शियल प्लांट', retailPrice: 65000, dealerPrice: 45500, minQty: 5, stock: 480 },
+    { id: 'WHS-514', name: 'कैलिफ़्को 250LPH इंडस्ट्रियल प्लांट', retailPrice: 12000, dealerPrice: 8400, minQty: 5, stock: 362 },
+    { id: 'WHS-515', name: 'स्टेनलेस स्टील वाटर चिलर (80L)', retailPrice: 5000, dealerPrice: 3500, minQty: 2, stock: 456 },
+    { id: 'WHS-516', name: 'हॉट एंड कोल्ड डिस्पेंसर (थोक 5 पैक)', retailPrice: 8000, dealerPrice: 5600, minQty: 20, stock: 225 },
+    { id: 'WHS-517', name: 'ऑटो फ्लश वाल्व (50 पीस बॉक्स)', retailPrice: 5000, dealerPrice: 3500, minQty: 2, stock: 403 },
+    { id: 'WHS-518', name: 'सोनेॉइड वाल्व 24V (30 पीस)', retailPrice: 15000, dealerPrice: 10500, minQty: 10, stock: 491 },
+    { id: 'WHS-519', name: 'टीडीएस मीटर डिजिटल (50 पीस)', retailPrice: 65000, dealerPrice: 45500, minQty: 10, stock: 392 },
+    { id: 'WHS-520', name: 'वाटर लीकेज अलार्म (25 पीस)', retailPrice: 8000, dealerPrice: 5600, minQty: 20, stock: 211 },
+    { id: 'WHS-521', name: 'प्री-फिल्टर हाउसिंग सेट (20 पीस)', retailPrice: 48000, dealerPrice: 33600, minQty: 5, stock: 444 },
+    { id: 'WHS-522', name: 'एंटी-स्केल मैग्नेटिक डिवाइस (10 पीस)', retailPrice: 65000, dealerPrice: 45500, minQty: 10, stock: 465 },
+    { id: 'WHS-523', name: 'मिनरल स्टोन कार्ट्रिज (30 पीस)', retailPrice: 8000, dealerPrice: 5600, minQty: 5, stock: 470 },
+    { id: 'WHS-524', name: 'कैलिफ़्को कॉम्पैक्ट आरओ (10 यूनिट)', retailPrice: 22000, dealerPrice: 15399, minQty: 20, stock: 462 },
+    { id: 'WHS-525', name: 'कैलिफ़्को हेरिटेज कॉपर (8 यूनिट)', retailPrice: 15000, dealerPrice: 10500, minQty: 20, stock: 242 },
   ];
 
   const handleBulkOrder = (prod) => {
